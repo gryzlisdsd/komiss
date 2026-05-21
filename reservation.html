@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Podsumowanie</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="car-box">
+
+<h1>Podsumowanie</h1>
+
+<p>Auto: <span id="car"></span></p>
+<p>Typ: <span id="type"></span></p>
+<p>Dni: <span id="days"></span></p>
+<p>Wynajem: <span id="rent"></span></p>
+<p>Cena: <span id="carPrice"></span></p>
+<p>Łącznie: <span id="total"></span></p>
+
+<br>
+
+<input id="name" placeholder="Imię"><br><br>
+<input id="email" placeholder="Email"><br><br>
+<input id="phone" placeholder="Telefon"><br><br>
+
+<button class="btn" onclick="reserveFinal()">Potwierdź</button>
+
+<p id="status"></p>
+
+</div>
+
+<script>
+document.getElementById("car").innerText = localStorage.getItem("carName");
+document.getElementById("type").innerText = localStorage.getItem("type");
+document.getElementById("days").innerText = localStorage.getItem("days");
+document.getElementById("rent").innerText = localStorage.getItem("rent");
+document.getElementById("carPrice").innerText = localStorage.getItem("carPrice");
+document.getElementById("total").innerText = localStorage.getItem("final");
+
+function reserveFinal(){
+
+let n=document.getElementById("name").value;
+let e=document.getElementById("email").value;
+let p=document.getElementById("phone").value;
+
+if(!n||!e||!p){
+document.getElementById("status").innerText="Uzupełnij dane";
+return;
+}
+
+document.querySelector(".car-box").innerHTML =
+"<h1 style='color:lime'>Zapisano ✔</h1>";
+}
+</script>
+
+</body>
+</html>

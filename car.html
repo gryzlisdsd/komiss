@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Auto</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAV -->
+<div class="nav">
+<div class="logo">KOMIS PREMIUM</div>
+</div>
+
+<!-- CAR CONTAINER -->
+<div class="car-box">
+
+<!-- LEWA STRONA -->
+<div class="car-left">
+
+<h1 id="name"></h1>
+
+<!-- SLIDER -->
+<div class="car-gallery">
+
+<img id="img1" class="thumb">
+<img id="img2" class="thumb">
+<img id="img3" class="thumb">
+
+</div>
+
+<p id="short"></p>
+<p id="long"></p>
+
+</div>
+
+<!-- PRAWA STRONA -->
+<div class="car-right">
+
+<h3>Konfiguracja</h3>
+
+<label><input type="checkbox" value="10000"> Felgi sportowe</label><br>
+<label><input type="checkbox" value="5000"> Audio premium</label><br>
+<label><input type="checkbox" value="3000"> LED</label><br>
+<label><input type="checkbox" value="4000"> Przyciemniane szyby</label><br>
+
+<br>
+
+<button class="btn" onclick="calc()">Oblicz cenę</button>
+
+<p id="price"></p>
+
+<hr>
+
+<h3>Zakup / Rezerwacja</h3>
+
+<select id="orderType">
+<option value="reservation">Rezerwacja</option>
+<option value="buy">Zakup</option>
+</select>
+
+<br>
+
+<input type="date" id="pickupDate">
+<input type="date" id="returnDate">
+
+<h3>Dane klienta</h3>
+
+<input id="fullName" placeholder="Imię i nazwisko">
+<input id="email" placeholder="Email">
+<input id="phone" placeholder="Telefon">
+
+<br><br>
+
+<button class="btn" onclick="reserve()">Potwierdź</button>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
